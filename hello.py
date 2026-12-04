@@ -4,3 +4,4 @@
 print("Задорожна")
 show_group()
 
+print("Привіт!")
